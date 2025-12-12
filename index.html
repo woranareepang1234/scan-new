@@ -197,7 +197,7 @@
                     alert('Error: face-api.js did not load. Please check your internet connection and refresh.');
                     return;
                 }
-                const MODEL_URL = 'https://script.google.com/macros/s/AKfycbxP2NWiWlC9V_GZn6EE9r_JCMrXUxcwZ3u4DCIDCdDK8OdzmalXcYsq9RSoCvm_sSoX/exec';
+                const MODEL_URL = 'https://script.google.com/macros/s/AKfycbzWOMKv64b2ILtrF5CpuKE2ZZMhX1B87sKNmjHnOqEBaMqwFWISS0IDuMljMkpYLKAd/exec';
                 await Promise.all([
                     faceapi.nets.ssdMobilenetv1.loadFromUri(MODEL_URL),
                     faceapi.nets.faceLandmark68Net.loadFromUri(MODEL_URL),
@@ -649,5 +649,6 @@
     </script>
 </body>
 </html>
+
 
 
